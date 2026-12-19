@@ -1,0 +1,4 @@
+TikTokLive>=6.0.0
+edge-tts>=7.0.0
+pygame-ce>=2.5.0
+colorama>=0.4.6

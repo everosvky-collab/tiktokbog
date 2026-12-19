@@ -1,0 +1,20 @@
+{
+  "tiktok_username": "@tu_usuario",
+  "voice": "es-MX-DaliaNeural",
+  "base_rate": "+4%",
+  "base_pitch": "+0Hz",
+  "volume": 1.0,
+  "read_joins": true,
+  "read_comments": true,
+  "read_follows": true,
+  "read_gifts": true,
+  "read_shares": true,
+  "join_cooldown_seconds": 120.0,
+  "group_joins_window_seconds": 4.0,
+  "pause_between_messages_ms": 420,
+  "max_queue_size": 25,
+  "max_comment_length": 220,
+  "humanize_names": true,
+  "ignore_users": [],
+  "blocked_words": []
+}

@@ -1,0 +1,32 @@
+# Entorno virtual
+.venv/
+venv/
+env/
+
+# Caché y compilados de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Artefactos de compilación / instalador (PyInstaller e Inno Setup)
+build/
+dist/
+installer_output/
+
+# Claves privadas y certificados privados (conservar solo .cer público si aplica)
+*.pfx
+*.p12
+*.key
+*.pem
+
+# Variables de entorno y secretos locales
+.env
+.env.*
+
+# Archivos temporales del sistema y editores
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
